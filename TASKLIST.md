@@ -7,7 +7,7 @@ It is automatically updated by dev0 as tasks are completed.
 
 ## Phase 1
 
-- [ ] ⏳ **Project Initialization & Configuration**
+- [x] ✅ **Project Initialization & Configuration**
   Initialize a new Next.js project using App Router. Set up Tailwind CSS, ESLint, and Prettier. Create the basic folder structure for components, lib, and types. Initialize a git repository.
 
 - [ ] ⏳ **Database Schema & Prisma Setup**

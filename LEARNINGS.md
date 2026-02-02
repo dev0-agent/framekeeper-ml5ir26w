@@ -30,4 +30,12 @@ Use this format when adding learnings:
 
 ## Learnings Log
 
-_(Agents will append their learnings below as tasks are completed)_
+### Task: Project Initialization & Configuration
+- **Completed:** 2026-02-02
+- **Task ID:** 1e59d743-e94d-460d-b45d-48c44d10e947
+- **Learnings:**
+  - Initialized project structure with Next.js 16 and Tailwind CSS 4.
+  - Configured Prettier with `prettier-plugin-tailwindcss` for consistent code formatting and Tailwind class sorting.
+  - Established `types/` directory for TypeScript type definitions.
+  - Encountered memory limits when running `bun install` in the current environment; manually updated `package.json` to ensure dependencies are tracked.
+
